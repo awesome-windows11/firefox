@@ -78,6 +78,8 @@ https://github.com/FilipePS/Traduzir-paginas-web
 [Gmail / Calendar checker](https://addons.mozilla.org/ru/firefox/user/1204619)
 <br>
 https://github.com/moritz-h/urls-list
+<br>
+https://github.com/crx8-com/bobo-speed
 
 <h2 align="center"><a href="https://github.com/awesome-windows11/firefox/tree/main/UnbrandedBuilds">⬇ Unbranded builds</a></h2>
 
